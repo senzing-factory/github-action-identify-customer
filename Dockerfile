@@ -1,4 +1,4 @@
-FROM python:3@sha256:61c06383336ec271f3ff69ceae4a4f011faa6f78638fefad00a1d82e807e5c39
+FROM python:3@sha256:9a432b7f5e2d651c668113227e93fac71728470ccc792061e903c2f074741028
 
 COPY /send-to-slack.py /
 
